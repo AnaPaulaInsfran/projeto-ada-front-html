@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários HTML</title>
+</head>
+<body>
+    <main>
+        <h1>Formulário</h1>
+        <hr> 
+        <br>
+        <form action="" method="post">
+            <div>
+                <!-- para label entender qual input se refere, o valor do for e do id precisam ser iguais -->
+                 <!-- 'value' é valor inicial do input, o 'name' é a forma como o JS identifica os campos do formulaário -->
+                <label for="texto">Nome:</label>
+                <!-- <input type="text" id="texto" placeholder="Informe o seu nome..." value="Ana Paula"> -->
+                <input type="text" id="texto" name="nome">
+            </div>
+            <br>
+            <div>
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha">
+            </div>
+            <br>
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <br>
+            <div>
+                <label for="data">Data de Nascimento:</label>
+                <input type="date" id="data" name="data">
+            </div>
+            <br>
+            <div>
+                <label for="hora">Horário:</label>
+                <input type="time" id="hora" name="hora">
+            </div>
+            <br>
+            <div>
+                <label for="qualquer">Número:</label>
+                <input type="number" id="qualquer" name="qualquer">
+            </div>
+            <br>
+            <div>
+                <label for="arquivo">Upload:</label>
+                <input type="file" id="arquivo" name="arquivo">
+            </div>
+            <br>
+            <div>
+                <label for="url">URL:</label>
+                <input type="url" id="url" name="url">
+            </div>
+            <br>
+            <div>
+                <label for="cor">Cor:</label>
+                <input type="color" id="cor" name="cor">
+            </div>
+            <br>
+            <div>
+                <label for="barra">Barra:</label>
+                <input type="range" id="barra" name="barra">
+            </div>
+     
+            <br>
+            <div>
+                <label for="selecionar">Selecionar:</label>
+                <input type="checkbox" id="selecionar" name="selecionar">
+            </div>
+   
+            <br>
+            <div>
+                <label for="umselecionado">Selecionar uma opção:</label>
+                <input type="radio" id="umselecionado" name="umselecionado">
+            </div>
+ 
+            <br>
+            <div>
+                <input type="reset" name="limpar" value="Limpar">
+            </div>
+   
+            </div>
+  
+            <br>
+            <textarea name="bio" id="bio" cols="30" rows="10"></textarea>
+            <div>
+                <input type="submit" name="submeter" value="Enviar">
+            </div>
+            <br>
+            <div>
+                <select name="select" id="select">
+                    <option value="" disabled selected>Selecione uma das opções</option>
+                    <option value="receita">Receita</option>
+                    <option value="despesa">Despesa</option>
+                    <option value="transferencia">Transferência</option>
+                </select>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

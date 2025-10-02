@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementos Semânticos do HTML5</title>
+</head>
+<body>
+    <!-- cabeçalho 'header', pode ser a barra de navegação 'nav' -->
+   <header>
+    <nav>Barra de navegação.</nav>
+   </header>
+   <!-- conteúdo principal 'main' barra latera 'aside', pode ser dentro ou fora do main-->
+   <main>
+    Conteúdo principal.
+    <!-- 'section' serve para separar em seções 'id' é único, não pode ser usado 2x na mesma página -->
+    <section id="about-me">
+        <!-- 'figure' usada para envolver a imagem de forma semântica 'figcaption' coloca a legenda na imagem -->
+        <figure>
+            <img src="images/foto-ana.jpg" alt="Ana Insfran - Imagem de perfil" width="200px">
+            <figcaption>Foto de perfil da Ana Insfran</figcaption>
+        </figure>
+    </section>
+    <section id="portfolio">
+        Portfólio
+    </section>
+    <section id="blog">
+        <!-- bloquinhos com post, que tem texto, vídeo -->
+        <article>
+            <header>imagem</header>
+            <main>título/subtítulo</main>
+            <footer>autor/data da postagem</footer>
+        </article>
+              
+    </section>
+   </main>
+   <aside>
+    Conteúdo barra lateral.
+   </aside>
+   <!-- rodapé 'footer' -->
+   <footer>
+    Desenvolvido por Ana Insfran.
+   </footer>
+</body>
+</html>
